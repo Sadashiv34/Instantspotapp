@@ -1,0 +1,32 @@
+# IDE specific
+.idea/
+*.iml
+.gradle/
+local.properties
+
+# Build artifacts
+build/
+app/build/
+server/node_modules/
+dist/
+
+# Logs
+*.log
+
+# Sensitive info
+.env
+google-services.json
+
+# System specific
+.DS_Store
+Thumbs.db
+
+# Android specific
+/captures
+.externalNativeBuild
+.cxx
+/build
+/app/build
+/local.properties
+/bundle
+/apk

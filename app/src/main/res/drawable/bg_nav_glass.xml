@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#B3000000" /> <!-- More opaque black with blur for better contrast -->
+    <corners android:radius="32dp" />
+    <stroke android:width="1.5dp" android:color="#33FFFFFF" /> <!-- Stronger border for depth -->
+</shape>

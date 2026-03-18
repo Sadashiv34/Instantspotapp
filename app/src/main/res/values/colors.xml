@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="neon_green">#22C55E</color>
+    <color name="neon_green_dim">#1A3326</color>
+    <color name="neon_green_alpha10">#1A22C55E</color>
+    <color name="neon_green_alpha30">#4D22C55E</color>
+    <color name="surface_dark">#0D0D0D</color>
+    <color name="surface_card">#111111</color>
+    <color name="surface_elevated">#1A1A1A</color>
+    <color name="border_subtle">#33FFFFFF</color>
+    <color name="border_green">#4022C55E</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#99FFFFFF</color>
+    <color name="text_muted">#66FFFFFF</color>
+    <color name="radar_blue">#3B82F6</color>
+    <color name="radar_blue_alpha">#553B82F6</color>
+    <color name="status_green_dot">#22C55E</color>
+    <color name="tab_bg_inactive">#1AFFFFFF</color>
+    <color name="tab_bg_active">#1A22C55E</color>
+    <color name="sign_in_border">#22C55E</color>
+    <color name="map_overlay">#CC000000</color>
+</resources>

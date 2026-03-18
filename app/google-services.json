@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "879382648596",
+    "project_id": "instantspot",
+    "storage_bucket": "instantspot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:879382648596:android:9963608436feb40d789401",
+        "android_client_info": {
+          "package_name": "com.example.instantspot"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "879382648596-t6q18v7su6qcosb30kabvte3a2vtsfpe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM8KmvZN-q-2bwx0NI_jAZQhKT2gLqNBY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "879382648596-t6q18v7su6qcosb30kabvte3a2vtsfpe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:879382648596:android:a6d7c625f242bb6b789401",
+        "android_client_info": {
+          "package_name": "tech.instantspot"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "879382648596-t6q18v7su6qcosb30kabvte3a2vtsfpe.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM8KmvZN-q-2bwx0NI_jAZQhKT2gLqNBY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "879382648596-t6q18v7su6qcosb30kabvte3a2vtsfpe.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

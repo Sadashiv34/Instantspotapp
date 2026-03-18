@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/navBarContainer"
+    android:layout_width="match_parent"
+    android:layout_height="120dp"
+    android:paddingBottom="24dp"
+    android:clipToPadding="false"
+    android:clipChildren="false">
+
+    <!-- Ambient Shadow/Glow -->
+    <View
+        android:id="@+id/navGlassBackground"
+        android:layout_width="0dp"
+        android:layout_height="70dp"
+        android:layout_marginHorizontal="20dp"
+        android:background="@drawable/bg_nav_glass"
+        android:elevation="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- indicators Layer (Underneath Icons) -->
+    <FrameLayout
+        android:id="@+id/indicatorLayer"
+        android:layout_width="0dp"
+        android:layout_height="70dp"
+        android:layout_marginHorizontal="20dp"
+        android:clipChildren="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <!-- Ambient Bottom Glow (Moved inside layer for sync) -->
+        <View
+            android:id="@+id/navAmbientGlow"
+            android:layout_width="160dp"
+            android:layout_height="20dp"
+            android:layout_gravity="bottom"
+            android:layout_marginBottom="-4dp"
+            android:background="@drawable/bg_nav_item_glow"
+            android:alpha="0.4" />
+
+        <!-- Physical Sliding Pill (Set to start for absolute translation) -->
+        <View
+            android:id="@+id/navActivePill"
+            android:layout_width="100dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center_vertical|start"
+            android:background="@drawable/bg_nav_active_pill"
+            android:elevation="11dp" />
+
+        <!-- Neon Glow Line (Set to start for absolute translation) -->
+        <View
+            android:id="@+id/navActiveNeonLine"
+            android:layout_width="32dp"
+            android:layout_height="3dp"
+            android:layout_gravity="bottom|start"
+            android:layout_marginBottom="4dp"
+            android:background="@drawable/bg_nav_neon_line"
+            android:elevation="12dp"
+            android:alpha="0.9" />
+            
+        <!-- Haptic Pulse Simulation View -->
+        <View
+            android:id="@+id/navHapticPulse"
+            android:layout_width="100dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center_vertical|start"
+            android:background="@drawable/bg_nav_active_pill"
+            android:alpha="0"
+            android:elevation="13dp" />
+    </FrameLayout>
+
+    <!-- Navigation Items Layer -->
+    <LinearLayout
+        android:id="@+id/navBar"
+        android:layout_width="0dp"
+        android:layout_height="70dp"
+        android:layout_marginHorizontal="20dp"
+        android:background="@android:color/transparent"
+        android:orientation="horizontal"
+        android:elevation="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <!-- Leaderboard -->
+        <FrameLayout
+            android:id="@+id/navLeaderboard"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:id="@+id/containerLeaderboard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/iconLeaderboard"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_lucide_trophy"
+                    app:tint="#6B7280" />
+
+                <TextView
+                    android:id="@+id/textLeaderboard"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="sans-serif-black"
+                    android:text="RANKS"
+                    android:textColor="#22C55E"
+                    android:textSize="8sp"
+                    android:letterSpacing="0.2"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Home -->
+        <FrameLayout
+            android:id="@+id/navHome"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:id="@+id/containerHome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/iconHome"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_lucide_home"
+                    app:tint="#6B7280" />
+
+                <TextView
+                    android:id="@+id/textHome"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="sans-serif-black"
+                    android:text="HOME"
+                    android:textColor="#22C55E"
+                    android:textSize="8sp"
+                    android:letterSpacing="0.2"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Profile -->
+        <FrameLayout
+            android:id="@+id/navProfile"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:clickable="true"
+            android:focusable="true">
+
+            <LinearLayout
+                android:id="@+id/containerProfile"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/iconProfile"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_lucide_user"
+                    app:tint="#6B7280" />
+
+                <TextView
+                    android:id="@+id/textProfile"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="sans-serif-black"
+                    android:text="PROFILE"
+                    android:textColor="#22C55E"
+                    android:textSize="8sp"
+                    android:letterSpacing="0.2"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </FrameLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
